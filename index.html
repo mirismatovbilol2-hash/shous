@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOUS - Sifatli Poyabzallar Do'koni</title>
+    <!-- Google Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Yuqori xabar paneli -->
+    <div class="top-bar">
+        <p><i class="fa-solid fa-truck-fast"></i> O'zbekiston bo'ylab bepul yetkazib berish! | Qo'llab-quvvatlash: <a href="https://t.me/mmbilol20" target="_blank"><i class="fa-brands fa-telegram"></i> @mmbilol20</a></p>
+    </div>
+
+    <!-- Navigatsiya -->
+    <header>
+        <nav class="navbar container">
+            <a href="index.html" class="logo">SHO<span>US</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Asosiy</a></li>
+                <li><a href="praduct.html">Mahsulotlar</a></li>
+                <li><a href="about.html">Biz haqimizda</a></li>
+                <li><a href="https://t.me/mmbilol20" target="_blank" class="contact-btn">Bog'lanish</a></li>
+            </ul>
+            <div class="nav-icons">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Poyabzal qidirish...">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <div class="cart-icon" onclick="toggleCart()">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cart-count">0</span>
+                </div>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Qalqib chiquvchi Savatcha -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Savatchangiz</h3>
+            <span class="close-cart" onclick="toggleCart()">&times;</span>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Dinamik qo'shiladi -->
+            <p class="empty-cart-msg">Savatchangiz bo'sh</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total-price">Jami: <span id="cartTotal">0 so'm</span></div>
+            <button class="checkout-btn" onclick="checkoutOrder()">Buyurtma berish (Telegram)</button>
+        </div>
+    </div>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-container container">
+            <div class="hero-content">
+                <span class="badge">Yangi Kolleksiya 2026</span>
+                <h1>Chegarasiz Sifat & Qulaylik</h1>
+                <p>Original Nike, Jordan, Running va Premium poyabzallarning eng sara to'plami faqat bizda.</p>
+                <div class="hero-btns">
+                    <a href="praduct.html" class="btn btn-primary">Xarid qilish <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#popular" class="btn btn-secondary">Ommaboplar</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>10k+</h3>
+                        <p>Mijozlar</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>1,000+</h3>
+                        <p>Modellar</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>4.9 <i class="fa-solid fa-star" style="color: #ff9800;"></i></h3>
+                        <p>Reyting</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="glow-circle"></div>
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=80" alt="Nike Air Max" class="floating-shoe">
+            </div>
+        </div>
+    </section>
+
+    <!-- Brandlar va Xizmatlar -->
+    <section class="features container">
+        <div class="feature-card">
+            <i class="fa-solid fa-truck"></i>
+            <div>
+                <h4>Tezkor Yetkazish</h4>
+                <p>24 soat ichida butun O'zbekistonga</p>
+            </div>
+        </div>
+        <div class="feature-card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <div>
+                <h4>100% Sifat Kafolati</h4>
+                <p>Faqat original va yuqori sifat</p>
+            </div>
+        </div>
+        <div class="feature-card">
+            <i class="fa-solid fa-headset"></i>
+            <div>
+                <h4>24/7 Qo'llab-quvvatlash</h4>
+                <p>Telegram: @mmbilol20 orqali</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ommabop Mahsulotlar -->
+    <section class="popular container" id="popular">
+        <div class="section-header">
+            <h2>Ommabop Modellari <span>(Nike & Premium)</span></h2>
+            <a href="praduct.html" class="view-all">Barchasini ko'rish <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+
+        <div class="products-grid" id="featuredProducts">
+            <!-- JS orqali dinamik yuklanadi -->
+        </div>
+    </section>
+
+    <!-- Banner Reklama -->
+    <section class="promo-banner container">
+        <div class="promo-content">
+            <h2>Nike Air Jordan Maxsus To'plami</h2>
+            <p>Faqat shu hafta - barcha Nike krossovkalariga 20% gacha chegirma!</p>
+            <a href="praduct.html" class="btn btn-light">Hozir ko'rish</a>
+        </div>
+    </section>
+
+    <!-- Telegram Support Callout -->
+    <section class="support-banner container">
+        <div class="support-box">
+            <div class="icon"><i class="fa-brands fa-telegram"></i></div>
+            <div class="info">
+                <h3>Savollaringiz bormi yoki buyurtma bermoqchimisiz?</h3>
+                <p>Bizning operatorimiz @mmbilol20 har qanday savolingizga tezda javob beradi.</p>
+            </div>
+            <a href="https://t.me/mmbilol20" target="_blank" class="btn btn-telegram"><i class="fa-brands fa-telegram"></i> Bog'lanish</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container container">
+            <div class="footer-col">
+                <a href="#" class="logo">SHO<span>US</span></a>
+                <p>Siz uchun eng qulay, chidamli va zamonaviy krossovkalar do'koni. Qadamingiz biz bilan ishonchli!</p>
+                <div class="socials">
+                    <a href="https://t.me/mmbilol20" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Tezkor Linklar</h4>
+                <ul>
+                    <li><a href="index.html">Asosiy</a></li>
+                    <li><a href="praduct.html">Mahsulotlar Katalogi</a></li>
+                    <li><a href="about.html">Biz haqimizda</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Kategoriyalar</h4>
+                <ul>
+                    <li><a href="praduct.html?cat=nike">Nike</a></li>
+                    <li><a href="praduct.html?cat=jordan">Jordan</a></li>
+                    <li><a href="praduct.html?cat=running">Yugurish uchun</a></li>
+                    <li><a href="praduct.html?cat=casual">Kundalik</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Aloqa</h4>
+                <ul>
+                    <li><i class="fa-solid fa-phone"></i> +998 90 123-45-67</li>
+                    <li><a href="https://t.me/mmbilol20" target="_blank"><i class="fa-brands fa-telegram"></i> @mmbilol20 (Telegram)</a></li>
+                    <li><i class="fa-solid fa-location-dot"></i> Toshkent sh., O'zbekiston</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SHOUS Shoes Store. Barcha huquqlar himoyalangan. Supporter: <a href="https://t.me/mmbilol20" target="_blank">@mmbilol20</a></p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

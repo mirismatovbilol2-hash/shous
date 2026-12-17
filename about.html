@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biz haqimizda - SHOUS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <p><i class="fa-solid fa-truck-fast"></i> O'zbekiston bo'ylab bepul yetkazib berish! | Qo'llab-quvvatlash: <a href="https://t.me/mmbilol20" target="_blank"><i class="fa-brands fa-telegram"></i> @mmbilol20</a></p>
+    </div>
+
+    <header>
+        <nav class="navbar container">
+            <a href="index.html" class="logo">SHO<span>US</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Asosiy</a></li>
+                <li><a href="praduct.html">Mahsulotlar</a></li>
+                <li><a href="about.html" class="active">Biz haqimizda</a></li>
+                <li><a href="https://t.me/mmbilol20" target="_blank" class="contact-btn">Bog'lanish</a></li>
+            </ul>
+            <div class="nav-icons">
+                <div class="cart-icon" onclick="toggleCart()">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cart-count">0</span>
+                </div>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Savatcha -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Savatchangiz</h3>
+            <span class="close-cart" onclick="toggleCart()">&times;</span>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart-msg">Savatchangiz bo'sh</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total-price">Jami: <span id="cartTotal">0 so'm</span></div>
+            <button class="checkout-btn" onclick="checkoutOrder()">Buyurtma berish (Telegram)</button>
+        </div>
+    </div>
+
+    <!-- About Content -->
+    <section class="about-hero container">
+        <div class="about-grid">
+            <div class="about-text">
+                <span class="badge">Kompaniya haqida</span>
+                <h1>SHO<span>US</span> — Sifat va Ishonch do'koni</h1>
+                <p>Biz 2023-yildan buyon O'zbekiston bozorida eng sara va sifatli poyabzallarni mijozlarimizga taqdim etib kelmoqdamiz. Maqsadimiz — har bir mijozga nafaqat chiroyli, balki oyoq salomatligi uchun qulay, uzoq muddat xizmat qiladigan krossovkalar yetkazib berishdir.</p>
+                <p>Bizning assortimentimizda Nike, Jordan, Running hamda boshqa premium brendlarning eng mashhur va yangi modellari mavjud. Har bir mahsulot sifat nazoratidan o'tadi.</p>
+                
+                <div class="about-features">
+                    <div class="about-feat-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>100% Sifatli materiallar</span>
+                    </div>
+                    <div class="about-feat-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Tezkor va xavfsiz yetkazib berish</span>
+                    </div>
+                    <div class="about-feat-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>@mmbilol20 orqali 24/7 tezkor qo'llab-quvvatlash</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=800&q=80" alt="Bizning poyabzal do'konimiz">
+            </div>
+        </div>
+    </section>
+
+    <!-- Jamoa / Supporter -->
+    <section class="supporter-section container">
+        <div class="section-header center">
+            <h2>Bizning Supporter & Bog'lanish</h2>
+            <p>Buyurtmalar, o'lchamlar va savollar bo'yicha biz bilan bog'laning</p>
+        </div>
+        <div class="supporter-card">
+            <div class="sup-avatar">
+                <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <h3>Bilolbek (Manager)</h3>
+            <p class="role">Mijozlarni qo'llab-quvvatlash va buyurtmalar menejeri</p>
+            <p class="bio">Sizga poyabzallar o'lchami, sifati va yetkazib berilishi bo'yicha eng to'g'ri maslahatni beramiz.</p>
+            <a href="https://t.me/mmbilol20" target="_blank" class="btn btn-telegram"><i class="fa-brands fa-telegram"></i> @mmbilol20 bilan bog'lanish</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container container">
+            <div class="footer-col">
+                <a href="#" class="logo">SHO<span>US</span></a>
+                <p>Siz uchun eng qulay, chidamli va zamonaviy krossovkalar do'koni. Qadamingiz biz bilan ishonchli!</p>
+                <div class="socials">
+                    <a href="https://t.me/mmbilol20" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Tezkor Linklar</h4>
+                <ul>
+                    <li><a href="index.html">Asosiy</a></li>
+                    <li><a href="praduct.html">Mahsulotlar Katalogi</a></li>
+                    <li><a href="about.html">Biz haqimizda</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Aloqa</h4>
+                <ul>
+                    <li><i class="fa-solid fa-phone"></i> +998 90 123-45-67</li>
+                    <li><a href="https://t.me/mmbilol20" target="_blank"><i class="fa-brands fa-telegram"></i> @mmbilol20</a></li>
+                    <li><i class="fa-solid fa-location-dot"></i> Toshkent sh., O'zbekiston</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SHOUS Shoes Store. Supporter: <a href="https://t.me/mmbilol20" target="_blank">@mmbilol20</a></p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
